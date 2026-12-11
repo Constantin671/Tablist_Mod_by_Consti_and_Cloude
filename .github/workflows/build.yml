@@ -1,7 +1,7 @@
-name: Build with Gradle
+name: Build Mod
 on:
   push:
-  working-directory: ./tablistgrid
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -19,3 +19,4 @@ jobs:
         with:
           name: tablist-grid
           path: build/libs/tablist-grid-1.0.0.jar
+          
